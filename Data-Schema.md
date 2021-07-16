@@ -53,7 +53,7 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-|     type     |            integer            |  not null    |
+|     type     |            string             |  not null    |
 
 # Images
 | Column Name  |           Data Type           |    Details   |
