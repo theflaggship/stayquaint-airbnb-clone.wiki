@@ -13,15 +13,16 @@
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
 |     name     |            string             |   not null   |
-|   addressId  |            string             |  not null,FK |
+|   addressId  |            integer            |  not null,FK |
 |    userId    |            integer            |  not null,FK |
 |  description |             text              |   not null   |
+|    price     |            decimal            |   not null   |
 |   reviewId   |            integer            |  not null,FK |
 |  categoryId  |            integer            |  not null,FK |
 |    imgUrl    |             text              |   not null   |
 |  breakfast   |            boolean            |   not null   |
-|    pool      |            boolean            |   not null   |
-|    wifi      |            boolean            |   not null   |
+|     pool     |            boolean            |   not null   |
+|     wifi     |            boolean            |   not null   |
 * addressId references Addresses
 * userId references Users
 * reviewId references Reviews
@@ -48,6 +49,6 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-|    imgUrl    |            text               |  not null    |
+|    imgUrl    |             text              |  not null    |
 |   lodgingId  |            integer            |  not null,FK |
 * lodgingId references Lodgings
