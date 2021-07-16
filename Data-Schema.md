@@ -28,6 +28,19 @@
 * reviewId references Reviews
 * categoryId references Categories
 
+# Addresses
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|   lodgingId  |            integer            |  not null,FK |
+|addressLineOne|            string             |   not null   |
+|addressLineTwo|            string             |   not null   |
+|    city      |            string             |   not null   |
+|    state     |            string             |   not null   |
+|  postalCode  |            integer            |   not null   |
+|    country   |            string             |   not null   |
+* lodgingId references Lodgings
+
 # Bookings
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
@@ -35,7 +48,7 @@
 |    userId    |            integer            |  not null,FK |
 |   lodgingId  |            integer            |  not null,FK |
 |   dateStart  |            integer            |  not null    |
-|   dateEnd    |            integer            |  not null    |
+|    dateEnd   |            integer            |  not null    |
 * userId references Users
 * lodgingId references Lodgings
 
@@ -51,4 +64,15 @@
 |      id      |            integer            |  not null,PK |
 |    imgUrl    |             text              |  not null    |
 |   lodgingId  |            integer            |  not null,FK |
+* lodgingId references Lodgings
+
+# Reviews
+| Column Name  |           Data Type           |    Details   |
+|:------------:|:-----------------------------:|:------------:|
+|      id      |            integer            |  not null,PK |
+|    userId    |            integer            |  not null.FK |
+|   lodgingId  |            integer            |  not null.FK |
+|    rating    |            integer            |  not null    |
+|   comment    |            string             |  not null    |
+* userId references Users
 * lodgingId references Lodgings
