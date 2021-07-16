@@ -32,7 +32,7 @@
 |      id      |            integer            |  not null,PK |
 |   lodgingId  |            integer            |  not null,FK |
 |addressLineOne|            string             |   not null   |
-|addressLineTwo|            string             |   not null   |
+|addressLineTwo|            string             |              |
 |    city      |            string             |   not null   |
 |    state     |            string             |   not null   |
 |  postalCode  |            integer            |   not null   |
