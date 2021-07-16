@@ -2,7 +2,7 @@
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| email           | sting      | not null     |
+| email           | string     | not null     |
 | username        | string     | not null     |
 | hashedPassword  | string     | not null     |
 * username : Unique : true
@@ -17,9 +17,7 @@
 |    userId    |            integer            |  not null,FK |
 |  description |             text              |   not null   |
 |    price     |            decimal            |   not null   |
-|   reviewId   |            integer            |  not null,FK |
 |  categoryId  |            integer            |  not null,FK |
-|    imgUrl    |             text              |   not null   |
 |  breakfast   |            boolean            |   not null   |
 |     pool     |            boolean            |   not null   |
 |     wifi     |            boolean            |   not null   |
