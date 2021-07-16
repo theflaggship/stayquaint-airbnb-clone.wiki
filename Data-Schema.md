@@ -30,7 +30,6 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            |  not null,PK |
-|   lodgingId  |            integer            |  not null,FK |
 |addressLineOne|            string             |   not null   |
 |addressLineTwo|            string             |              |
 |    city      |            string             |   not null   |
