@@ -23,7 +23,6 @@
 |     wifi     |            boolean            |   not null   |
 * addressId references Addresses
 * userId references Users
-* reviewId references Reviews
 * categoryId references Categories
 
 # Addresses
