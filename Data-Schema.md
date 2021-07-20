@@ -36,7 +36,6 @@
 |    state     |            string             |   not null   |
 |  postalCode  |            integer            |   not null   |
 |    country   |            string             |   not null   |
-* lodgingId references Lodgings
 
 # Bookings
 | Column Name  |           Data Type           |    Details   |
